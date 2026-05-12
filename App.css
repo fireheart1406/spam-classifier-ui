@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f4ff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: #1a1a2e;
+}
+
+.header p {
+  color: #666;
+  margin-top: 6px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.input {
+  width: 100%;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 15px;
+  resize: vertical;
+  outline: none;
+  transition: border 0.2s;
+  font-family: inherit;
+}
+
+.input:focus {
+  border-color: #6c63ff;
+}
+
+.btn {
+  margin-top: 14px;
+  width: 100%;
+  padding: 14px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+  background: #574fd6;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 24px;
+  border-radius: 16px;
+}
+
+.spam-box {
+  background: #fff0f0;
+  border: 1.5px solid #ffcccc;
+}
+
+.ham-box {
+  background: #f0fff4;
+  border: 1.5px solid #b2f5c8;
+}
+
+.error-box {
+  background: #fff8e1;
+  border: 1.5px solid #ffe082;
+  color: #7B5800;
+}
+
+.result h2 {
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+  color: #1a1a2e;
+}
+
+.confidence-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.confidence-item {
+  flex: 1;
+  background: white;
+  border-radius: 10px;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.label {
+  color: #666;
+  font-size: 14px;
+}
+
+.value {
+  font-weight: 700;
+  font-size: 18px;
+  color: #1a1a2e;
+}
+
+.bar-track {
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #6c63ff, #ff6584);
+  border-radius: 99px;
+  transition: width 0.6s ease;
+}
+
+.bar-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #999;
+  margin-top: 4px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 32px;
+  color: #aaa;
+  font-size: 13px;
+}
